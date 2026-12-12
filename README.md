@@ -2,9 +2,7 @@
 
 Computer Science Student at CUNY Queens College | Aspiring Software Engineer
 
-<!-- Add your links here, then delete this comment:
-[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE/) · [LeetCode](https://leetcode.com/u/YOUR-HANDLE/)
--->
+[LinkedIn](https://www.linkedin.com/in/aymanakhan/) · [LeetCode](https://leetcode.com/u/aymanakhan/)
 
 ## About Me
 
@@ -25,6 +23,7 @@ experienced engineers.
 
 **Languages:** TypeScript, JavaScript, Python, Java, C++  
 **Frontend:** React, Next.js, Tailwind CSS  
+**Algorithms:** greedy debt settlement (tabsplit), SM-2 spaced repetition (daxbok, in progress)  
 **Testing:** Vitest, pytest  
 **Tools:** Git, GitHub, VS Code  
 **Learning now:** FastAPI, SQL (SQLite and Postgres)
